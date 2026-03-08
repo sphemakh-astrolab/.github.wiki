@@ -7,7 +7,7 @@ In this tutorial, we will start by understanding the core commands, we will then
 
 ---
 
-### Part 1: The Core Git Commands Explained
+## 1. The Core Git Commands Explained
 
 Before typing anything, it helps to visualise how Git tracks your files. Git uses three main stages to manage your work:
 
@@ -29,11 +29,11 @@ Here are the essential commands you will use to move files through these stages:
 
 ---
 
-### Part 2: Managing Your PHYS1026 Essay Project
+## 2. Managing Your PHYS1026 Essay Project
 
 Now let's put those commands to use! For this assignment, you were given one of three topics: *Life in the Universe*, *Observing Instruments*, or *Planets in the Solar system*. We will set up your project structure for your specific topic, while using a hypothetical essay outline to practice.
 
-#### Step 1: Setting Up Your Project Folder
+### Step 1: Setting Up Your Project Folder
 
 First, we need to create a folder on your computer to hold your essay and figures. Open your Linux terminal and follow these steps:
 
@@ -52,7 +52,7 @@ cd PHYS1026_Essay
 
 
 
-#### Step 2: Initializing Git
+### Step 2: Initializing Git
 
 Now that you are inside your project folder, tell Git to start watching it.
 
@@ -61,7 +61,7 @@ git init
 
 ```
 
-#### Step 3: Creating Your README File
+### Step 3: Creating Your README File
 
 Every good project starts with a `README.md` file. The `.md` stands for Markdown, a simple way to format text. We will use the `code` command to create the file and open it directly in VS Code.
 
@@ -87,7 +87,7 @@ This essay explores the topic of [Insert your assigned topic here: Life in the U
 
 3. **Save your file:** In VS Code, go to `File > Save` (or press `Ctrl + S`).
 
-#### Step 4: Making Your First Commit
+### Step 4: Making Your First Commit
 
 Let's go back to your terminal to save this file into Git's history.
 
@@ -114,7 +114,7 @@ git commit -m "Create README with student details and executive summary"
 
 
 
-#### Step 5: Creating the Figures Folder and Essay Outline
+### Step 5: Creating the Figures Folder and Essay Outline
 
 Now let's set up the actual essay outline and a place to store your plots. To demonstrate how to structure your outline, we will use the hypothetical topic: *Galileo's observations of Jupiter and its moons*.
 
@@ -167,7 +167,7 @@ code essay_outline.md
 
 *(Save the file in VS Code using `Ctrl + S`)*
 
-#### Step 6: Committing the Rest of Your Project Safely
+### Step 6: Committing the Rest of Your Project Safely
 
 You have made new changes to your working directory (added a `figures` folder and the `essay_outline.md` file). Let's go back to the terminal and save them **one at a time**. This is a fantastic habit to keep your project organized!
 

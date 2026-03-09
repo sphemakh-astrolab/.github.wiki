@@ -80,7 +80,7 @@ code README.md
 **Student Number:** 1234567
 
 ## Executive Summary
-This essay explores the topic of [Insert your assigned topic here: Life in the Universe / Observing Instruments / Planets in the Solar system]. It will provide an overview of current scientific consensus, key discoveries, and future research directions relevant to the physics. 
+This essay explores Galileo's observations of the Jupiter and its moons. It will provide an overview of his work, key discoveries, and the impact of his work on physics today. 
 
 ```
 

@@ -75,8 +75,8 @@ code README.md
 2. **Type your information:** VS Code will now open. Inside the editor, type out your details and your executive summary. Remember, you must base your summary on your **assigned topic**.
 ```markdown
 # PHYS1026 Essay Project
-**Name:** Jane 
-**Surname:** Doe
+**Name:** Nikisha 
+**Surname:** Abbu
 **Student Number:** 1234567
 
 ## Executive Summary
@@ -98,7 +98,7 @@ git status
 ```
 
 
-2. **Add the file to the Staging Area:** Let's carefully add just this one file.
+2. **Add the file to the Staging Area:**
 ```bash
 git add README.md
 
@@ -125,12 +125,10 @@ mkdir figures
 ```
 
 
-> **Important Git Rule:** Git tracks *files*, not empty folders. To force Git to track your new `figures` folder before you actually put any plots in it, we will use the `touch` command to create a hidden, empty dummy file inside it called `.keep`.
-
+> **Important Git Rule:** Git tracks *files*, not empty folders. Download the Wits logo from this [link](https://www.wits.ac.za/media/wits-university-style-assets/images/wits-logo.svg) and use it as your first image in the folder. Include this log at the top of your essay write up. 
 
 ```bash
-touch figures/.keep
-
+wget --output-document figures/wits-logo.svg https://www.wits.ac.za/media/wits-university-style-assets/images/wits-logo.svg # or download it manually
 ```
 
 
@@ -156,7 +154,7 @@ code essay_outline.md
 * [Placeholder for Figure 1: Galileo's observation sketches, to be saved in /figures]
 
 ## 3. Implications for Physics and Astronomy
-* Proof that celestial bodies can orbit a center other than Earth.
+* Proof that celestial bodies can orbit a centre other than Earth.
 * The blow to the Ptolemaic system.
 
 ## 4. Conclusion
@@ -169,7 +167,7 @@ code essay_outline.md
 
 ### Step 6: Committing the Rest of Your Project Safely
 
-You have made new changes to your working directory (added a `figures` folder and the `essay_outline.md` file). Let's go back to the terminal and save them **one at a time**. This is a fantastic habit to keep your project organized!
+You have made new changes to your working directory (added a `figures` folder and the `essay_outline.md` file). Let's go back to the terminal and save them **one at a time**. This is a good habit to keep your project organised!
 
 1. **Check status:**
 ```bash
@@ -180,8 +178,8 @@ git status
 
 2. **Add and commit the figures folder file:**
 ```bash
-git add figures/.keep
-git commit -m "Add figures directory for essay plots"
+git add figures/wits-logo.svg
+git commit -m "Add figures directory for essay plots and figures"
 
 ```
 

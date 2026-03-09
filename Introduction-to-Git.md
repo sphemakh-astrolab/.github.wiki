@@ -80,7 +80,7 @@ code README.md
 **Student Number:** 1234567
 
 ## Executive Summary
-This essay explores the topic of [Insert your assigned topic here: Life in the Universe / Observing Instruments / Planets in the Solar system]. It will provide an overview of current scientific consensus, key discoveries, and future research directions relevant to the physics of our universe.
+This essay explores the topic of [Insert your assigned topic here: Life in the Universe / Observing Instruments / Planets in the Solar system]. It will provide an overview of current scientific consensus, key discoveries, and future research directions relevant to the physics. 
 
 ```
 
@@ -125,7 +125,7 @@ mkdir figures
 ```
 
 
-> **Important Git Rule:** Git tracks *files*, not empty folders. Download the Wits logo from this [link](https://www.wits.ac.za/media/wits-university-style-assets/images/wits-logo.svg) and use it as your first image in the folder. Include this log at the top of your essay write up. 
+> **Important Git Rule:** Git tracks *files*, not empty folders. Download the Wits logo from this [link](https://www.wits.ac.za/media/wits-university-style-assets/images/wits-logo.svg) and use it as your first image in the folder. Include this logo at the top of your essay write up. 
 
 ```bash
 wget --output-document figures/wits-logo.svg https://www.wits.ac.za/media/wits-university-style-assets/images/wits-logo.svg # or download it manually
